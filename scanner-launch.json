@@ -1,0 +1,15 @@
+{
+  "args": [],
+  "buildId": "typed-snapshot-registry-proofpath-v3",
+  "cwd": "C:\\Users\\Admin\\Downloads",
+  "exe": "C:\\Users\\Admin\\Downloads\\Collector++.exe",
+  "httpBench": false,
+  "httpBenchNoAdmin": false,
+  "mode": "complete-terminal-snapshot",
+  "pid": 5752,
+  "scanOnce": false,
+  "scanOnceNoAdmin": false,
+  "stage": "launch",
+  "sysmonRefreshOnce": false,
+  "writtenAt": "2026-12-14T20:15:48.5050503-06:00"
+}
